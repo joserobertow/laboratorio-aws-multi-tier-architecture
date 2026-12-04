@@ -157,3 +157,7 @@ A aplicação WordPress é implantada sobre uma VPC com sub-redes públicas, pri
 ## Créditos
 
 Atividade prática de treinamento em AWS realizada como parte do meu aprendizado. Este repositório é um registro pessoal de estudo, escrito com minhas próprias palavras, sem reproduzir conteúdo protegido do material original.
+
+---
+
+**Data da atividade:** 09 de outubro de 2026.
